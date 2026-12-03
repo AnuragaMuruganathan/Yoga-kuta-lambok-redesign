@@ -1,0 +1,56 @@
+{
+  "site": "rascalskutalombok",
+  "originalUrl": "https://yogakutalombok.com/",
+  "originalDomain": "yogakutalombok.com",
+  "siteType": "single-page",
+  "industry": "hotel-yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cormorant Garamond Light",
+    "allowed": ["Cormorant Garamond"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#8A9A7B", "#3E4437"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 20
+  },
+  "layout": {
+    "maxSideMarginPx": 40,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.3,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#101 Luxury Editorial"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "notes": [
+    "The supplied domain redirects to rascalskutalombok.com; the redesign uses the currently served Rascals brand and content.",
+    "The original wordmark is live Cormorant Garamond Light text, not an image file.",
+    "Section and grid gaps are 5px; mobile sections may grow to fit their content.",
+    "No original-site links are used for internal navigation. Booking, menu, WhatsApp, Instagram and maps retain real external destinations."
+  ]
+}

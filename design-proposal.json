@@ -1,0 +1,18 @@
+{
+  "site": "rascalskutalombok",
+  "industry": "hotel-yoga",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#101 Luxury Editorial"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "fonts": ["Cormorant Garamond"],
+  "palette": ["#8A9A7B", "#3E4437", "#F2F2EC"],
+  "hero": "Three original photographs share a top line at unequal widths and heights: pool aerial, open-air room and poolside detail; the headline and booking action occupy the remaining print column",
+  "sections": ["three-print pool hero", "wide mosaic with sage fact field", "unequal room panel band", "sun-up and sun-down dining tabs", "dark wellness editorial split", "Lombok image-and-list mosaic", "compact contact close"],
+  "motifs": ["three-pool rhythm translated into three-print compositions and panel proportions"],
+  "components": ["AnchorHeader", "Reveal", "DiningTabs", "ResponsiveImage"],
+  "header": "sticky opaque sage, wordmark left, four anchor links and booking action right; mobile menu expands in document flow",
+  "footer": "compact deep-olive footer with local anchors and real contact links"
+}

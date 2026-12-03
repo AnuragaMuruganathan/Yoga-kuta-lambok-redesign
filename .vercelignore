@@ -1,0 +1,9 @@
+.source/
+.taste-skill/
+qa/
+audit/
+qa-live/
+.env*
+node_modules/
+.next/
+*.tsbuildinfo

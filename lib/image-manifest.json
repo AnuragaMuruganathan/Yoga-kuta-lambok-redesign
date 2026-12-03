@@ -1,0 +1,110 @@
+{
+  "pool-aerial": {
+    "src": "/images/pool-aerial-1600.webp",
+    "srcSet": "/images/pool-aerial-480.webp 480w, /images/pool-aerial-800.webp 800w, /images/pool-aerial-1280.webp 1280w, /images/pool-aerial-1600.webp 1600w",
+    "width": 1600,
+    "height": 1600
+  },
+  "guests-drinks": {
+    "src": "/images/guests-drinks-400.webp",
+    "srcSet": "/images/guests-drinks-400.webp 400w",
+    "width": 400,
+    "height": 600
+  },
+  "poolside-coconuts": {
+    "src": "/images/poolside-coconuts-666.webp",
+    "srcSet": "/images/poolside-coconuts-480.webp 480w, /images/poolside-coconuts-666.webp 666w",
+    "width": 666,
+    "height": 1000
+  },
+  "outdoor-shower": {
+    "src": "/images/outdoor-shower-1600.webp",
+    "srcSet": "/images/outdoor-shower-480.webp 480w, /images/outdoor-shower-800.webp 800w, /images/outdoor-shower-1280.webp 1280w, /images/outdoor-shower-1600.webp 1600w",
+    "width": 1600,
+    "height": 2000
+  },
+  "pool-dusk": {
+    "src": "/images/pool-dusk-699.webp",
+    "srcSet": "/images/pool-dusk-480.webp 480w, /images/pool-dusk-699.webp 699w",
+    "width": 699,
+    "height": 932
+  },
+  "room-04": {
+    "src": "/images/room-04-533.webp",
+    "srcSet": "/images/room-04-480.webp 480w, /images/room-04-533.webp 533w",
+    "width": 533,
+    "height": 533
+  },
+  "garden-walk": {
+    "src": "/images/garden-walk-1600.webp",
+    "srcSet": "/images/garden-walk-480.webp 480w, /images/garden-walk-800.webp 800w, /images/garden-walk-1280.webp 1280w, /images/garden-walk-1600.webp 1600w",
+    "width": 1600,
+    "height": 1600
+  },
+  "restaurant-service": {
+    "src": "/images/restaurant-service-1600.webp",
+    "srcSet": "/images/restaurant-service-480.webp 480w, /images/restaurant-service-800.webp 800w, /images/restaurant-service-1280.webp 1280w, /images/restaurant-service-1600.webp 1600w",
+    "width": 1600,
+    "height": 1067
+  },
+  "restaurant-service-mobile": {
+    "src": "/images/restaurant-service-mobile-800.webp",
+    "srcSet": "/images/restaurant-service-mobile-480.webp 480w, /images/restaurant-service-mobile-800.webp 800w",
+    "width": 800,
+    "height": 1000
+  },
+  "dining-evening": {
+    "src": "/images/dining-evening-1536.webp",
+    "srcSet": "/images/dining-evening-480.webp 480w, /images/dining-evening-800.webp 800w, /images/dining-evening-1280.webp 1280w, /images/dining-evening-1536.webp 1536w",
+    "width": 1536,
+    "height": 2048
+  },
+  "yoga-shala": {
+    "src": "/images/yoga-shala-1600.webp",
+    "srcSet": "/images/yoga-shala-480.webp 480w, /images/yoga-shala-800.webp 800w, /images/yoga-shala-1280.webp 1280w, /images/yoga-shala-1600.webp 1600w",
+    "width": 1600,
+    "height": 1199
+  },
+  "yoga-class": {
+    "src": "/images/yoga-class-1066.webp",
+    "srcSet": "/images/yoga-class-480.webp 480w, /images/yoga-class-800.webp 800w, /images/yoga-class-1066.webp 1066w",
+    "width": 1066,
+    "height": 1066
+  },
+  "magnesium-pool": {
+    "src": "/images/magnesium-pool-450.webp",
+    "srcSet": "/images/magnesium-pool-450.webp 450w",
+    "width": 450,
+    "height": 600
+  },
+  "sauna": {
+    "src": "/images/sauna-450.webp",
+    "srcSet": "/images/sauna-450.webp 450w",
+    "width": 450,
+    "height": 450
+  },
+  "surf": {
+    "src": "/images/surf-1600.webp",
+    "srcSet": "/images/surf-480.webp 480w, /images/surf-800.webp 800w, /images/surf-1280.webp 1280w, /images/surf-1600.webp 1600w",
+    "width": 1600,
+    "height": 900
+  },
+  "surf-mobile": {
+    "src": "/images/surf-mobile-800.webp",
+    "srcSet": "/images/surf-mobile-480.webp 480w, /images/surf-mobile-800.webp 800w",
+    "width": 800,
+    "height": 800
+  },
+  "island-horses": {
+    "src": "/images/island-horses-450.webp",
+    "srcSet": "/images/island-horses-450.webp 450w",
+    "width": 450,
+    "height": 600
+  },
+  "staff-group": {
+    "src": "/images/staff-group-470.webp",
+    "srcSet": "/images/staff-group-470.webp 470w",
+    "width": 470,
+    "height": 450
+  }
+}
